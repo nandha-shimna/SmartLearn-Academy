@@ -1,0 +1,196 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+
+    <!-- Page Title -->
+    <title>Testimonials</title>
+
+    <!-- External CSS File -->
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Navigation Menu -->
+    <nav>
+
+        <a href="index.html">Home</a>
+
+        <a href="about.html">About Us</a>
+
+        <a href="courses.html">Courses</a>
+
+        <a href="faculty.html">Faculty</a>
+
+        <a href="demo.html">Demo Classes</a>
+
+        <a href="testimonials.html">Testimonials</a>
+
+        <a href="contact.html">Contact Us</a>
+
+    </nav>
+
+    <!-- Testimonials Page Header -->
+    <section class="testimonial-header">
+
+        <h1>Testimonials</h1>
+
+    </section>
+
+    <!-- Student Testimonials Section -->
+    <section class="student-testimonials">
+
+        <h2>Student Testimonials</h2>
+
+        <!-- Student Testimonials Loaded Dynamically from JSON -->
+        <div class="testimonial-container"
+             id="student-testimonials"></div>
+
+    </section>
+
+    <!-- Parent Testimonials Section -->
+    <section class="parent-testimonials">
+
+        <h2>Parent Testimonials</h2>
+
+        <!-- Parent Testimonials Loaded Dynamically from JSON -->
+        <div class="testimonial-container"
+             id="parent-testimonials"></div>
+
+    </section>
+
+    <!-- Success Stories Section -->
+    <section class="success-stories">
+
+        <h2>Success Stories</h2>
+
+        <div class="success-container">
+
+            <!-- Success Story Card -->
+            <div class="success-card">
+
+                <h3>95% Success Rate</h3>
+
+                <p>
+                    Our students consistently achieve outstanding
+                    results in school and board examinations through
+                    dedicated guidance and structured learning programs.
+                </p>
+
+            </div>
+
+            <!-- Success Story Card -->
+            <div class="success-card">
+
+                <h3>500+ Students Trained</h3>
+
+                <p>
+                    Over the years, SmartLearn Academy has successfully
+                    mentored and guided hundreds of students toward
+                    academic excellence and personal growth.
+                </p>
+
+            </div>
+
+            <!-- Success Story Card -->
+            <div class="success-card">
+
+                <h3>20+ Experienced Educators</h3>
+
+                <p>
+                    Our team of qualified teachers brings years of
+                    teaching experience and subject expertise,
+                    ensuring every student receives the best possible support.
+                </p>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- Feedback Form Section -->
+    <section class="feedback-section">
+
+        <h2>Share Your Experience With Us</h2>
+
+        <p class="feedback-subtitle">
+            We value your feedback and would love to hear about your
+            learning journey with SmartLearn Academy.
+        </p>
+
+        <!-- Feedback Submission Form -->
+        <form class="feedback-form"
+              onsubmit="return validateFeedbackForm()">
+
+            <!-- User Name Input -->
+            <input
+                type="text"
+                id="feedbackName"
+                placeholder="Your Name"
+                required>
+
+            <!-- User Email Input -->
+            <input
+                type="email"
+                id="feedbackEmail"
+                placeholder="Your Email"
+                required>
+
+            <!-- Feedback Category Selection -->
+            <select id="feedbackCategory" required>
+
+                <option value="">
+                    Select Category
+                </option>
+
+                <option>
+                    Student
+                </option>
+
+                <option>
+                    Parent
+                </option>
+
+            </select>
+
+            <!-- Feedback Message Input -->
+            <textarea
+                rows="6"
+                id="feedbackMessage"
+                placeholder="Write your feedback here..."
+                required></textarea>
+
+            <!-- Submit Button -->
+            <button type="submit">
+                Submit Feedback
+            </button>
+
+        </form>
+
+    </section>
+
+    <!-- Footer Section -->
+    <footer>
+
+        <p>SmartLearn Academy</p>
+
+        <p>Email: info@smartlearn.com</p>
+
+        <p>Phone: +971 50 000 0000</p>
+
+        <p>© 2026 SmartLearn Academy. All Rights Reserved.</p>
+
+    </footer>
+
+    <!-- Form Validation Script -->
+    <script src="js/validation.js"></script>
+
+    <!-- JavaScript File for Loading Testimonials from JSON -->
+    <script src="js/main.js"></script>
+
+</body>
+
+</html>
